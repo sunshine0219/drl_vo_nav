@@ -6,7 +6,7 @@
 #
 # usage:
 #
-# This script is to publish pedestrian kinematic maps and lidar historical map.
+# 发布卷积神经网络（CNN）相关数据的节点，将特征或结果传递给导航或决策模块。
 #------------------------------------------------------------------------------
 import numpy as np
 import rospy

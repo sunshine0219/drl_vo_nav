@@ -5,7 +5,7 @@
 #
 # usage:
 #
-# This script is to publish the goal points and evaluate the navigation performance.
+# 连续目标点（路径点）自动发布脚本，支持复杂路径或多目标导航实验。
 #------------------------------------------------------------------------------
 
 import rospy

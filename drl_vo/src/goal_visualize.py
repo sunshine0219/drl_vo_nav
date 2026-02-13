@@ -5,7 +5,7 @@
 #
 # usage:
 #
-# This script is to visualize the goal point in the rviz.
+# 用于可视化导航目标，辅助展示在仿真/实验环境中目标点的设置和变化。
 #------------------------------------------------------------------------------
 
 import rospy

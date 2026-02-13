@@ -5,7 +5,7 @@
 #
 # usage:
 #
-# This script is to publish the ground truth of pedestrian kinematics from Gazebo.
+# 行人跟踪与发布相关脚本，提取和发布场景中动态行人的状态信息，对动态场景导航至关重要。
 #------------------------------------------------------------------------------
 
 import rospy

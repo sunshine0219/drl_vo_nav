@@ -5,7 +5,8 @@
 #
 # usage:
 #
-# This script is to train the DRL-VO policy using the PPO algorithm.
+# DRL-VO核心训练脚本
+# 包括模拟环境交互、数据采集、模型更新与保存，是理解整个DRL训练机制的关键。
 #------------------------------------------------------------------------------
 
 import numpy as np

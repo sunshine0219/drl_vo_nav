@@ -5,7 +5,7 @@
 #
 # usage:
 #
-# This script is to publish the sub-goal point using the pure pursit algorithm.
+# 实现pure pursuit纯跟踪算法，是一种常见的机器人路径跟踪算法，便于和DRL方法对比或集成。
 #------------------------------------------------------------------------------
 
 import rospy

@@ -5,7 +5,8 @@
 #
 # usage: python drl_vo_inference.py
 #
-# This script is the inference code of the DRL-VO policy.
+# 深度强化学习-速度障碍（DRL-VO）模型的推理脚本
+# 实现训练好模型的加载及实际决策推理流程，常用于导航测试阶段。
 #------------------------------------------------------------------------------
 
 # import modules
